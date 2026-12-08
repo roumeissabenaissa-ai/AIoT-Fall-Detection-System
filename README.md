@@ -353,13 +353,9 @@ Therefore, MQTT is used for real-time sensor communication and inference, while 
 - Enhance data storage and communication security.
 - Extend the monitoring system with additional features.
 
-## 13. Demonstration Video
 
-Watch the demonstration video to see how the AIoT Fall Detection System works:
 
-[AIoT Fall Detection System – Demo Video](PASTE_YOUR_VIDEO_LINK_HERE)
-
-## 13. Author
+## 12. Author
 
 Developed as an academic AIoT project.
 
