@@ -1,0 +1,27 @@
+{
+    "model_name": "Weighted 1D CNN",
+    "input_shape": [
+        400,
+        6
+    ],
+    "sampling_frequency": 200,
+    "window_duration_seconds": 2,
+    "window_size": 400,
+    "step_size": 200,
+    "overlap": 0.5,
+    "features": [
+        "acc_x",
+        "acc_y",
+        "acc_z",
+        "gyro_x",
+        "gyro_y",
+        "gyro_z"
+    ],
+    "acceleration_unit": "m/s^2",
+    "gyroscope_unit": "rad/s",
+    "threshold": 0.6,
+    "labels": {
+        "0": "ADL",
+        "1": "Fall"
+    }
+}
